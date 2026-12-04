@@ -1,13 +1,23 @@
 [
   {
-    "id": "RedDeer:https://news.google.com/rss/articles/CBMipwFBVV95cUxPdzg0bU1ZRVZjdUFnenFKTDdjd2FCaVRWMkVSamk0Y18xa0pSSUZISkxOdHpMejdwUHpSVUtMWm1vU29uWlRFeU54S1ZWSUJQOVNJcXUwamxCRG1COTFXdFJWQ2dnTlJfSVpNakdhSXB",
-    "title": "Update: Red Deer Emergency Services clear hospital floor fire - CentralAlbertaOnline.com",
-    "source": "CentralAlbertaOnline.com",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdzg0bU1ZRVZjdUFnenFKTDdjd2FCaVRWMkVSamk0Y18xa0pSSUZISkxOdHpMejdwUHpSVUtMWm1vU29uWlRFeU54S1ZWSUJQOVNJcXUwamxCRG1COTFXdFJWQ2dnTlJfSVpNakdhSXBDYTdISUwwbEpsX3B0dmZXbXUyY05sZzFWMDdsQTM5QkMxblVnWWxtbE1nVWZBQmYzMlpidkxVVQ?oc=5",
-    "snippet": "Update: Red Deer Emergency Services clear hospital floor fire CentralAlbertaOnline.com",
-    "publishedAt": "2026-12-02T21:44:41.000Z",
-    "region": "RedDeer",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "id": "Edmonton:https://news.google.com/rss/articles/CBMiggFBVV95cUxOMkpaTnU4RTM3eXZvNFZOQVNIaURrUmxXaFlkTVJXSXpmMkNVQXZ6Q3ZFNzh0eVJ1a3VoSGthbjhSczhjbjRCSF9YTHhXZTZUMVJWXzktV3dwQ0c5LW56Q1RoQUVBbGt4endQNXRfY2",
+    "title": "Opinion: Continuing care key to solving ER crisis - Edmonton Journal",
+    "source": "Edmonton Journal",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMkpaTnU4RTM3eXZvNFZOQVNIaURrUmxXaFlkTVJXSXpmMkNVQXZ6Q3ZFNzh0eVJ1a3VoSGthbjhSczhjbjRCSF9YTHhXZTZUMVJWXzktV3dwQ0c5LW56Q1RoQUVBbGt4endQNXRfY2w2VGZwOFdqQUNKeTNEY083NlN3?oc=5",
+    "snippet": "Opinion: Continuing care key to solving ER crisis Edmonton Journal",
+    "publishedAt": "2026-12-03T21:01:25.000Z",
+    "region": "Edmonton",
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
+  },
+  {
+    "id": "Lethbridge:https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdkFtUjJ4dkwwTjVEcmJaS2V3OGZBZ0djU3BjSGJMcmFUemNBSjBCLXdzWjZnUUdLZzBPZjZOX2wtZUF4aHdZbUhmd1I3aHFneFgyYzJjTFB0bGFMNjM2REVCMTNGNndCQldkUC1L",
+    "title": "Lethbridge reaches deal to keep integrated emergency services for five years - The Lethbridge Herald",
+    "source": "The Lethbridge Herald",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdkFtUjJ4dkwwTjVEcmJaS2V3OGZBZ0djU3BjSGJMcmFUemNBSjBCLXdzWjZnUUdLZzBPZjZOX2wtZUF4aHdZbUhmd1I3aHFneFgyYzJjTFB0bGFMNjM2REVCMTNGNndCQldkUC1LcDNUWktOdVFIYlk1VkF2Vzc5ZUZvbU1Xc3Jfd2tjWExEWk1ZMHN5MC1qYjhScE85MFE1Y0ExREhsaTR6VGZVYnN2bzFyLTdNdzJLYXNrQlAxZl8zVkEyZHpha2wzVlVjby1BSDgwbg?oc=5",
+    "snippet": "Lethbridge reaches deal to keep integrated emergency services for five years The Lethbridge Herald",
+    "publishedAt": "2026-12-03T16:38:45.000Z",
+    "region": "Lethbridge",
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
     "id": "Lethbridge:https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWm81SzJLdWZrY05YamRNWEk2R3piaVQ0LWxrem55alBYbERqMlpXdEY3c0s1NEdvWDVXVW1DT0NXMlk4RzF4RWNUQVJGT0paMV9zbl81SGlBVFU5U1NfT3Q1NDZobUY3MHQxMXAx",
@@ -17,7 +27,7 @@
     "snippet": "“Great day for Lethbridge”: Hyggen welcomes five-year EMS agreement My Lethbridge Now",
     "publishedAt": "2026-12-02T20:55:58.000Z",
     "region": "Lethbridge",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
     "id": "Edmonton:https://news.google.com/rss/articles/CBMihwFBVV95cUxQQWpwVVVXTnRUcnh3NWlmazhlT2cxZUhzbm53ZFlnNy1NRkdlMy1PZ25hU1A4UGxlRFkyN2lLOG1aZHVIekVNeFVZVVdSRElBUWY4RmZsdXNGdHZYZk1CdGJlRU5wMDNpYjlqUHlGZz",
@@ -27,7 +37,7 @@
     "snippet": "1 more soldier injured in CFB Wainwright fire released from Alberta hospital Global News",
     "publishedAt": "2026-12-01T22:15:59.000Z",
     "region": "Edmonton",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
     "id": "GrandePrairie:https://news.google.com/rss/articles/CBMiywFBVV95cUxNdkcxc2xidjc4bWh3X1ZmQUVhTmtwR0R1TUNnOF9vd0N3ZHJFVXdqajR4UklaTHhnak40WURyaGh6ZWNrVW1KLXBza3E1QlBQcGxXTHFCYndJTktNSlRiTTlEMGU2cVRHSTM1Z",
@@ -37,7 +47,17 @@
     "snippet": "Grande Prairie Regional Hospital welcomes new obstetrician, gynecologist My Grande Prairie Now",
     "publishedAt": "2026-11-25T19:07:52.000Z",
     "region": "GrandePrairie",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
+  },
+  {
+    "id": "Calgary:https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNjV5Y01TYm1HUEw5T29uaWU0MGtCV0pZbnA4el9Qcmc2U19qVlpjUC1GMzg2VDVwRWlzVUVicFZGZ0FaX0NBbl9EVEllNEdkRGZHXzRZdmY1MFZGMjU4blFZVTJzdEd4UVRRVUM5QUd",
+    "title": "Premier defends health-care reforms in wake of reports targeting wait times - Calgary Herald",
+    "source": "Calgary Herald",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNjV5Y01TYm1HUEw5T29uaWU0MGtCV0pZbnA4el9Qcmc2U19qVlpjUC1GMzg2VDVwRWlzVUVicFZGZ0FaX0NBbl9EVEllNEdkRGZHXzRZdmY1MFZGMjU4blFZVTJzdEd4UVRRVUM5QUdoTmFVQ0E3Z3JmU2ZBYWYzcUNGYTc4WVlxVE04YjduQTl6d1JBNWNYVmdaR3FJUnpmVkwtc05ZRVoteXM?oc=5",
+    "snippet": "Premier defends health-care reforms in wake of reports targeting wait times Calgary Herald",
+    "publishedAt": "2026-11-21T08:00:00.000Z",
+    "region": "Calgary",
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
     "id": "RedDeer:https://news.google.com/rss/articles/CBMigAFBVV95cUxQb3ZTYnIzMV9xakx3OFpTSTJEaHhCSzRTdXFLV2Y0WHEwNVRfQUxkQUJvVkVpN0RqY3pOdVp0X3c0X25EYTgxY29IdEpiNTlmWk5lMVU0STdiNXRfSm5yWXczTTljMFgyTG5wenMxV3l",
@@ -47,7 +67,7 @@
     "snippet": "Red Deer ER wait times climb higher Red Deer Advocate",
     "publishedAt": "2026-11-20T08:00:00.000Z",
     "region": "RedDeer",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
     "id": "Calgary:https://news.google.com/rss/articles/CBMisAFBVV95cUxQUVpsZ1JvVmVpWGZGTVVKSFdNX2FfcTlVbkVCTGJDdHhtNHhaWUp4cnlPSDlqUVRZSUNlN2tfakFWQi1jRXBaa0txWkkxMGQ2NWR0R1lJaDNQT3BjTDA1SmZ4MG5UWXd6WXRJMWJudy1",
@@ -57,7 +77,17 @@
     "snippet": "Alberta emergency room wait times average four hours per patient: report CityNews Calgary",
     "publishedAt": "2026-11-19T08:00:00.000Z",
     "region": "Calgary",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
+  },
+  {
+    "id": "Calgary:https://news.google.com/rss/articles/CBMisgFBVV95cUxQREVxd1o0aHV0QUpIcXRld01Qb2R3U0ZfM3RvV3RXRWt1SWhQQU83RkgxZHpUWHNvclVleWYyaUJWRHp0TkVZTjY0VE5GcGdNYzNtVkJXVGt0UXU4V1k3MXFxRTAzNDdwb0tWZ1VDRkJ",
+    "title": "‘Not functioning properly’: Bleak report on health-care wait times released - CTV News",
+    "source": "CTV News",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQREVxd1o0aHV0QUpIcXRld01Qb2R3U0ZfM3RvV3RXRWt1SWhQQU83RkgxZHpUWHNvclVleWYyaUJWRHp0TkVZTjY0VE5GcGdNYzNtVkJXVGt0UXU4V1k3MXFxRTAzNDdwb0tWZ1VDRkJpYWhxbEhrbW9nLWdMN2w1X3Z0RllWUENXVXB6Vlk2ckQ4OFZ5YVAwZURoRUVaSFdfbFktSGRfZWpJUnRXNkp0M1Jn?oc=5",
+    "snippet": "‘Not functioning properly’: Bleak report on health-care wait times released CTV News",
+    "publishedAt": "2026-11-19T08:00:00.000Z",
+    "region": "Calgary",
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
     "id": "FortMcMurray:https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWRjdUNiZTlxbkhPMUEtUkF5eGkzeFlYWERsZUdtUm94YU16ZmVBU1d0VlUteTJMMkhBSGRuZDcxUHRHa0JLNDEyTnFPcWpuQTJqOFkyVmpvcGFJQjhObXdNYld2REVSNVVDaE",
@@ -67,17 +97,7 @@
     "snippet": "Fort McMurray selected for new urgent care centre in $39M Alberta expansion play 103.7",
     "publishedAt": "2026-11-13T08:00:00.000Z",
     "region": "FortMcMurray",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
-  },
-  {
-    "id": "Lethbridge:https://news.google.com/rss/articles/CBMif0FVX3lxTFBaaEhkTXB0S25WdXFtcHFCZjJDNHZ4SE9Ca3hNcG5nalktZjdlazlrMFlpLV9yRU1hTXN3Qm5id3ZzcW1qRnpJckptWHFQOWgzSkVPS0R5RmZuT3JOeXp1SDlfSEM1RmtyRlh6ci1z",
-    "title": "Lethbridge picked for urgent care expansion - Crowsnest Pass Herald",
-    "source": "Crowsnest Pass Herald",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaaEhkTXB0S25WdXFtcHFCZjJDNHZ4SE9Ca3hNcG5nalktZjdlazlrMFlpLV9yRU1hTXN3Qm5id3ZzcW1qRnpJckptWHFQOWgzSkVPS0R5RmZuT3JOeXp1SDlfSEM1RmtyRlh6ci1zb1dnRC1xamhLU2pCWlJ2NDQ?oc=5",
-    "snippet": "Lethbridge picked for urgent care expansion Crowsnest Pass Herald",
-    "publishedAt": "2026-11-11T08:00:00.000Z",
-    "region": "Lethbridge",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
     "id": "FortMcMurray:https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcFhDbEdsVk1oVy1yQ2hIakUxYVpzd3E4Tm9uZ3liajlNWm5pYUg0RTRlcmlheUVHZVd3SFlNLVpRYXFueGJJczh3akRnZTdBRV9JTXFFenVCbUZMX3pYeldlV2w5SWl5VndZeH",
@@ -87,27 +107,17 @@
     "snippet": "New urgent-care centres won’t replace need for south hospital, city councillors say CTV News",
     "publishedAt": "2026-11-11T08:00:00.000Z",
     "region": "FortMcMurray",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
-    "id": "RedDeer:https://news.google.com/rss/articles/CBMikgFBVV95cUxOOGhKVjhKTXIxMmpIYlpEcVJhalM4SXhzcmN6VXZsaFVsUGdMc0h0S1V1LXlEOG5qa0JEMHJYdWUwd09QQnVaSUFlZ3ZrVWJUSXFNYU5aZ2lYQXBMUnd2d081cUZya2JsTEs1b3BLNF9",
-    "title": "Alberta plans to spend $39M to more than double the number of urgent care centres in province - CBC",
-    "source": "CBC",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOGhKVjhKTXIxMmpIYlpEcVJhalM4SXhzcmN6VXZsaFVsUGdMc0h0S1V1LXlEOG5qa0JEMHJYdWUwd09QQnVaSUFlZ3ZrVWJUSXFNYU5aZ2lYQXBMUnd2d081cUZya2JsTEs1b3BLNF9wd1RmczVMcWEtNE5tbzAtQXJ2RlBpTFBLaVBFZUJ3ZDYzQQ?oc=5",
-    "snippet": "Alberta plans to spend $39M to more than double the number of urgent care centres in province CBC",
-    "publishedAt": "2026-11-09T08:00:00.000Z",
-    "region": "RedDeer",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
-  },
-  {
-    "id": "RedDeer:https://news.google.com/rss/articles/CBMisAFBVV95cUxOdTVPZXRsSlZfYUxDdlduUjBubnZibFZxa2hrenhHV0ZIVzNET0VKSVJRbU1TOHRGWi1mcndFNTZHNUtDX1RIa1B2Z0Y4bG9GaW1zOUIxXzVGcWc2dDRHWHBYVkYtR3dVdzk5TG5kSzc",
-    "title": "Sylvan Lake to get new urgent care centre as Alberta announces $39M investment - rdnewsnow.com",
-    "source": "rdnewsnow.com",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdTVPZXRsSlZfYUxDdlduUjBubnZibFZxa2hrenhHV0ZIVzNET0VKSVJRbU1TOHRGWi1mcndFNTZHNUtDX1RIa1B2Z0Y4bG9GaW1zOUIxXzVGcWc2dDRHWHBYVkYtR3dVdzk5TG5kSzc3T2EyclhGQWloOXo3b0JtNTlIS1dRVkE1ZmYtWkphdDMyc1A2RmJ0MjNoVXBpZUFtdC1Cd1E0cUtGcU1RSWF3eg?oc=5",
-    "snippet": "Sylvan Lake to get new urgent care centre as Alberta announces $39M investment rdnewsnow.com",
-    "publishedAt": "2026-11-09T08:00:00.000Z",
-    "region": "RedDeer",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "id": "FortMcMurray:https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVZYUEJGTFpRMHd1OExxSzFrWmRCOGxqcXY5MzA3Qnc5V09DWUxxc2ExT1B6cGJNRjlMTFhjMmktNW1iWWlLOEJ2T2Q5YnNyRGlLMTB2UndsQkxOSWlzeWdZU2l1ZHdrelpqUE",
+    "title": "Alberta commits $39 million to planning nine new urgent care centres - My Lethbridge Now",
+    "source": "My Lethbridge Now",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVZYUEJGTFpRMHd1OExxSzFrWmRCOGxqcXY5MzA3Qnc5V09DWUxxc2ExT1B6cGJNRjlMTFhjMmktNW1iWWlLOEJ2T2Q5YnNyRGlLMTB2UndsQkxOSWlzeWdZU2l1ZHdrelpqUEVMaHEtLVdlY0FxSl83OHF2N1hMaGFnM3FHRFVJNjhlSFEwa1ZBU2ZDTFhnSGpqZGk0QXNZTEVnMzIwbEZVd3FiUlNqT2FlR20zazY5MFNDcFNBZw?oc=5",
+    "snippet": "Alberta commits $39 million to planning nine new urgent care centres My Lethbridge Now",
+    "publishedAt": "2026-11-10T08:00:00.000Z",
+    "region": "FortMcMurray",
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
     "id": "Lethbridge:https://news.google.com/rss/articles/CBMimwFBVV95cUxQazFCcURyeGJtanVIZ19XVURESHZucVVEQlBhRjZaYzRSeW1RczNyZ2RSVFlnTlJiMGt1X0hkUm1kVlZQb1pQRVVQajhUX2dUMk5ZYVcxc2YwNFlfVVdtSmFLajhfNEYtTHppZ0Rx",
@@ -117,7 +127,47 @@
     "snippet": "Nine new urgent care centres announced across Alberta Lethbridge News Now",
     "publishedAt": "2026-11-09T08:00:00.000Z",
     "region": "Lethbridge",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
+  },
+  {
+    "id": "FortMcMurray:https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR2JOeEo2cDJDa1VqcGZwQ1V0YVZIQktuaUJzTVB2bUFLejdNLUh0MjhsSDRYNDdNZHhUcGVQT0RDWWxBZ1k5Ql9NWFJOMTlYV05XQzNxbkFFZjlGQ3BYRTQzVFlXRFhYMkl5ZG",
+    "title": "Alberta advancing plans to open 9 new urgent care centres - Global News",
+    "source": "Global News",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR2JOeEo2cDJDa1VqcGZwQ1V0YVZIQktuaUJzTVB2bUFLejdNLUh0MjhsSDRYNDdNZHhUcGVQT0RDWWxBZ1k5Ql9NWFJOMTlYV05XQzNxbkFFZjlGQ3BYRTQzVFlXRFhYMkl5ZG9XU2tLbEVGUDhLQTR5c3BCb2t5RUNQalBkZERueEM0?oc=5",
+    "snippet": "Alberta advancing plans to open 9 new urgent care centres Global News",
+    "publishedAt": "2026-11-09T08:00:00.000Z",
+    "region": "FortMcMurray",
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
+  },
+  {
+    "id": "FortMcMurray:https://news.google.com/rss/articles/CBMikgFBVV95cUxOOGhKVjhKTXIxMmpIYlpEcVJhalM4SXhzcmN6VXZsaFVsUGdMc0h0S1V1LXlEOG5qa0JEMHJYdWUwd09QQnVaSUFlZ3ZrVWJUSXFNYU5aZ2lYQXBMUnd2d081cUZya2JsTEs1b3",
+    "title": "Alberta plans to spend $39M to more than double the number of urgent care centres in province - CBC",
+    "source": "CBC",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOGhKVjhKTXIxMmpIYlpEcVJhalM4SXhzcmN6VXZsaFVsUGdMc0h0S1V1LXlEOG5qa0JEMHJYdWUwd09QQnVaSUFlZ3ZrVWJUSXFNYU5aZ2lYQXBMUnd2d081cUZya2JsTEs1b3BLNF9wd1RmczVMcWEtNE5tbzAtQXJ2RlBpTFBLaVBFZUJ3ZDYzQQ?oc=5",
+    "snippet": "Alberta plans to spend $39M to more than double the number of urgent care centres in province CBC",
+    "publishedAt": "2026-11-09T08:00:00.000Z",
+    "region": "FortMcMurray",
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
+  },
+  {
+    "id": "FortMcMurray:https://news.google.com/rss/articles/CBMigwFBVV95cUxPNk92NVdvd2U4UUZHOW1ibC1Zb2NXZElYQ3pMaDhfM0hpaHF6NVhxVlh4elYyS3oxQXhXUWVKT25PeE9JZ0N2WWtSaUlmWUNtNmJJTExwUU5tc0pOOS03elBMMVg2T0VqdGFURU",
+    "title": "Alberta announces $39M for nine new urgent care centres - CityNews Edmonton",
+    "source": "CityNews Edmonton",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNk92NVdvd2U4UUZHOW1ibC1Zb2NXZElYQ3pMaDhfM0hpaHF6NVhxVlh4elYyS3oxQXhXUWVKT25PeE9JZ0N2WWtSaUlmWUNtNmJJTExwUU5tc0pOOS03elBMMVg2T0VqdGFURU5yc0owc2VTakxaRTZRazYxUEIxQko1VQ?oc=5",
+    "snippet": "Alberta announces $39M for nine new urgent care centres CityNews Edmonton",
+    "publishedAt": "2026-11-09T08:00:00.000Z",
+    "region": "FortMcMurray",
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
+  },
+  {
+    "id": "Calgary:https://news.google.com/rss/articles/CBMiowFBVV95cUxPUVRKbEU2N0JCWWlpdHoxanVVRWk5dm5KWUxqSmJoUXp6eGRkd3EwSkJWVkVZRG5fTDZ2Nnd6WDFhY2VuNnYxYklnd0dZOF9Tel9mRmVXZGx6Tk9Fd1prZEpua284c0FJR3A5YU5wcXZ",
+    "title": "Alberta’s hospital triage program now in operation: Danielle Smith - Global News",
+    "source": "Global News",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUVRKbEU2N0JCWWlpdHoxanVVRWk5dm5KWUxqSmJoUXp6eGRkd3EwSkJWVkVZRG5fTDZ2Nnd6WDFhY2VuNnYxYklnd0dZOF9Tel9mRmVXZGx6Tk9Fd1prZEpua284c0FJR3A5YU5wcXZPODZuc0JZSHFzaGFNellxRDZ4dmZiRWNfU2w3TWJmSkhHa2tZcDZtbGgwQXRXTnZRWm5V?oc=5",
+    "snippet": "Alberta’s hospital triage program now in operation: Danielle Smith Global News",
+    "publishedAt": "2026-11-07T08:00:00.000Z",
+    "region": "Calgary",
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
     "id": "RedDeer:https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXQlREZUl3Z2ZXWmVtRVZEcExxSU5jZUlzR3ZmV3hNcEl5T0g2MTJmSUtOVExrWTVHbWxicWhoVnh0akhVOXFTYjIzUnJpTjA?oc=5",
@@ -127,77 +177,27 @@
     "snippet": "Alberta hospitals resume normal operations following major emergency response www.hospitalnews.com",
     "publishedAt": "2026-10-19T07:00:00.000Z",
     "region": "RedDeer",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
-    "id": "GrandePrairie:https://news.google.com/rss/articles/CBMirwFBVV95cUxOU1lNSC04TmFxczdHN0hjZHpjT01WRnVlcFBub0Z5N2VWckRMNVdWTS1CQ3BOa3M2RDdnb3lfMjBvVW9nb0V1TGVfSVczSFlGQ2M0M2xhaUUtektYT3FaVFhobVZyMDh4T01Bd",
-    "title": "Weapon detection screening installed at U of A Hospital emergency department - Edmonton Journal",
+    "id": "GrandePrairie:https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcDZpdC1GOThxS2hVR082ZjVrZTdGbTJXa1pFaXR6MGJMVXZqWFh3RFhQVllwTTltSFZQRU1HMFZaU2xYcThsWldIM0lpcGFJd0Q1bXhxeGhlSmJsQVVEak5TZ2d5S2xiVVNRV",
+    "title": "'The worst it's ever been': Alberta implements triage liaison physicians as emergency rooms continue to buckle under pressure - Edmonton Journal",
     "source": "Edmonton Journal",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU1lNSC04TmFxczdHN0hjZHpjT01WRnVlcFBub0Z5N2VWckRMNVdWTS1CQ3BOa3M2RDdnb3lfMjBvVW9nb0V1TGVfSVczSFlGQ2M0M2xhaUUtektYT3FaVFhobVZyMDh4T01BdFJRSU1EWEs0amY1R2VCaGpUckd4ZXNvaGJlbk82NDd5YWoxcXdHLVNqaWRSN0pNZmtpNk1xUUJ6QTJiNGN2OUZ2aUpR?oc=5",
-    "snippet": "Weapon detection screening installed at U of A Hospital emergency department Edmonton Journal",
-    "publishedAt": "2026-09-02T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcDZpdC1GOThxS2hVR082ZjVrZTdGbTJXa1pFaXR6MGJMVXZqWFh3RFhQVllwTTltSFZQRU1HMFZaU2xYcThsWldIM0lpcGFJd0Q1bXhxeGhlSmJsQVVEak5TZ2d5S2xiVVNRVGVrUjdNOXlFX3ZxRl9lYWFXNjI2U0xSdHRoMTdjNE9uNjM5Z05tSm9xNWJuTERKNVhfODR1RFcteU1ybFktMWp0UFcxT1RxV0JRc1dOWlJvYXl3ME51Z2Vlc01Ddk1PcUpHTnRfaHRRZ0hwLTYwZTNRTmJYa21PX0w5M2w2WHlV?oc=5",
+    "snippet": "'The worst it's ever been': Alberta implements triage liaison physicians as emergency rooms continue to buckle under pressure Edmonton Journal",
+    "publishedAt": "2026-10-17T07:00:00.000Z",
     "region": "GrandePrairie",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
-    "id": "GrandePrairie:https://news.google.com/rss/articles/CBMi0gFBVV95cUxPejVhY1BSV1dzSVA5UGxSNWNJUTJkUE42Z3dqQVRrdWVRVml1MDM1RklTcW1oalQtNlEwcng3ZjVDQ1dTclNsalRtOVdGZExVdnYtdGNlekJETE9fQ25uUmtNZTFyZ0tYa2tQR",
-    "title": "Beaverlodge Municipal Hospital ED facing three physician shortages this week - My Grande Prairie Now",
-    "source": "My Grande Prairie Now",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPejVhY1BSV1dzSVA5UGxSNWNJUTJkUE42Z3dqQVRrdWVRVml1MDM1RklTcW1oalQtNlEwcng3ZjVDQ1dTclNsalRtOVdGZExVdnYtdGNlekJETE9fQ25uUmtNZTFyZ0tYa2tQRVdvQ2VNS040MUF4UndlaGVBdkdkYXIwbTAxMHc1a2xmX1UtUEtLSHhycGRsUmxyeThyZk9ZUjJOblo1WHBCTGphQUxsMzVrbmVXaFk4bTVScUZtc3lKSWZGdWw1TmNQVlZPN3UzRXc?oc=5",
-    "snippet": "Beaverlodge Municipal Hospital ED facing three physician shortages this week My Grande Prairie Now",
-    "publishedAt": "2026-08-17T07:00:00.000Z",
-    "region": "GrandePrairie",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
-  },
-  {
-    "id": "Lethbridge:https://news.google.com/rss/articles/CBMiswFBVV95cUxPakpjUzBvQUhoQU1nenBoN0lqZ3RsQlVYTzlSdVJ3ckhmeHdfTFZ2TFFjMk5JUHVaWjI2QS11bl91blpUcEFPWVhFZHFXVVUwbjE3cWE5ME1kWEtGREV0TlZiM09RT0N2ZWw0NFN1",
-    "title": "Lethbridge Fire and Emergency Services urge river safety amid summer heat - CTV News",
-    "source": "CTV News",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPakpjUzBvQUhoQU1nenBoN0lqZ3RsQlVYTzlSdVJ3ckhmeHdfTFZ2TFFjMk5JUHVaWjI2QS11bl91blpUcEFPWVhFZHFXVVUwbjE3cWE5ME1kWEtGREV0TlZiM09RT0N2ZWw0NFN1UnFHa053aFRIR1kyYWJrVFkyQVU1Rjh0MFRNRW00MGFiMVFsZEZLdDN3MHVjemRvOFFFbEMyWGl6MXd0d1NtLUVrV2NCYw?oc=5",
-    "snippet": "Lethbridge Fire and Emergency Services urge river safety amid summer heat CTV News",
-    "publishedAt": "2026-07-21T07:00:00.000Z",
-    "region": "Lethbridge",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
-  },
-  {
-    "id": "Calgary:https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbG85SEJpczdIWklZX3FQeFBZWU1DeEZTeGt5WUNBLXZhVjBOU2R2MWkzMEV2RjFKTElfcWJwNW1McGttNEFCeHFrYzYtRFBlVDdVblFHSmxXTkxzM3YyX2hscFA1UVFfVmdJTDRLc08",
+    "id": "Edmonton:https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbG85SEJpczdIWklZX3FQeFBZWU1DeEZTeGt5WUNBLXZhVjBOU2R2MWkzMEV2RjFKTElfcWJwNW1McGttNEFCeHFrYzYtRFBlVDdVblFHSmxXTkxzM3YyX2hscFA1UVFfVmdJTDRLc0",
     "title": "What a new report reveals about the true cause of Canada’s massive emergency wait times - CTV News",
     "source": "CTV News",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbG85SEJpczdIWklZX3FQeFBZWU1DeEZTeGt5WUNBLXZhVjBOU2R2MWkzMEV2RjFKTElfcWJwNW1McGttNEFCeHFrYzYtRFBlVDdVblFHSmxXTkxzM3YyX2hscFA1UVFfVmdJTDRLc085cjdwMnVIYU94THJmNkl2SmwzWGNZTGI4cF9YNFZYY0w0S002SXdIeml6Z2trLWFON1IwWURyb0loMGw3U0lGMEtSaTJIZHg5WlExZ2xyU3RBRVk?oc=5",
     "snippet": "What a new report reveals about the true cause of Canada’s massive emergency wait times CTV News",
     "publishedAt": "2026-06-25T07:00:00.000Z",
-    "region": "Calgary",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
-  },
-  {
-    "id": "Edmonton:https://news.google.com/rss/articles/CBMiowFBVV95cUxOa2o5UjF0OWVacWk2VkN0UWF6ZXJqVnJHTkhvWVBNYzJRREtHVzJ2Nl9EbS1PbTJPMFc2bzNlZFNjRU5kTnJGclo1c1QtS0szclVzRGhzWlMzSXpfazFCN20teDFMZXhzTTdfR2lmLX",
-    "title": "Edmonton ER patients wait longer, stay longer than anywhere else in Alberta: AHS data - Edmonton Journal",
-    "source": "Edmonton Journal",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa2o5UjF0OWVacWk2VkN0UWF6ZXJqVnJHTkhvWVBNYzJRREtHVzJ2Nl9EbS1PbTJPMFc2bzNlZFNjRU5kTnJGclo1c1QtS0szclVzRGhzWlMzSXpfazFCN20teDFMZXhzTTdfR2lmLXZyN0FfX1d5TGh0OEhGUHdvYno1LTRJZmJLYnZjN3Q5cXNsLUYyU2JCSEU0cUxEdzZjSXJz?oc=5",
-    "snippet": "Edmonton ER patients wait longer, stay longer than anywhere else in Alberta: AHS data Edmonton Journal",
-    "publishedAt": "2026-06-22T07:00:00.000Z",
     "region": "Edmonton",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
-  },
-  {
-    "id": "Calgary:https://news.google.com/rss/articles/CBMic0FVX3lxTE1qSWVEYzdqeW9SeExBZjkweVpKM0JuaEdQbG9LakhteThfNGx5eUJhR0VVOWFDYzgyVlBGSTE4VXROOXdDaFViLWhxTktyU29paXgteU10aTBLMThXYzE4UElBY3B1TUpTdXhvZHNNNU5",
-    "title": "Focus on Impact | Harnessing data research - Cumming School of Medicine",
-    "source": "Cumming School of Medicine",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qSWVEYzdqeW9SeExBZjkweVpKM0JuaEdQbG9LakhteThfNGx5eUJhR0VVOWFDYzgyVlBGSTE4VXROOXdDaFViLWhxTktyU29paXgteU10aTBLMThXYzE4UElBY3B1TUpTdXhvZHNNNU5nOFk?oc=5",
-    "snippet": "Focus on Impact | Harnessing data research Cumming School of Medicine",
-    "publishedAt": "2026-06-11T02:28:13.000Z",
-    "region": "Calgary",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
-  },
-  {
-    "id": "MedicineHat:https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb182QjU1c2VrV05RZ3BIODVWTHQzdDNmWUg2ZGIxV3hiLWtRQzA3NnNXb2pESWpwblV4d2trd0V0Y1huQlhUYjdRVmN2RzlBTVAxbjJsNndoV1hlYlcyT3pYMmZQYUhEY29VbTN",
-    "title": "Deja vu, but worse: ER docs say government action hasn’t matched crisis - Medicine Hat News",
-    "source": "Medicine Hat News",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb182QjU1c2VrV05RZ3BIODVWTHQzdDNmWUg2ZGIxV3hiLWtRQzA3NnNXb2pESWpwblV4d2trd0V0Y1huQlhUYjdRVmN2RzlBTVAxbjJsNndoV1hlYlcyT3pYMmZQYUhEY29VbTN1bjd0dUtaQWhLdXhPNjhUWEl5RjFjSXVLSXNkLWpYbXBhVUFHN19iMm55cThGb0Yza3AxeDdtVDR4RjNrRWFCT3otSjJLNHp1MERxenNxeHR6R3RjZw?oc=5",
-    "snippet": "Deja vu, but worse: ER docs say government action hasn’t matched crisis Medicine Hat News",
-    "publishedAt": "2026-06-05T07:00:00.000Z",
-    "region": "MedicineHat",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
     "id": "Calgary:https://news.google.com/rss/articles/CBMirAFBVV95cUxNblhoOThEczdTRGUyM21HMC05WmYxQ3JkZjE5VFBUcVFVa2M4RnluYzBFdGlTSmZUNEFNUDJ0Y1hHWThDWkhsOGdyNUVPRHZ4WmFER2xNWlRiLXhKM3V2aGZqQzBOM2Y4X3N5ZldqXzJ",
@@ -207,7 +207,27 @@
     "snippet": "Alberta’s ER deaths spotlight systemic hospital underfunding Policy Alternatives",
     "publishedAt": "2026-05-21T07:00:00.000Z",
     "region": "Calgary",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
+  },
+  {
+    "id": "Lethbridge:https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeC16aGVvbWNOeHEta1JxVWp6TXl1enVLdE1vN3NxcWEzYmhzTnN4S1NYTVJ0MHJtMHBHSGh4OWFWcnZ3eUltak5mLXpMWTB6UUhWRVNUek1NRzlpd052dXlVY2JZOTU2NlVrcFVo",
+    "title": "Alberta municipalities split on future of integrated EMS services - CBC",
+    "source": "CBC",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeC16aGVvbWNOeHEta1JxVWp6TXl1enVLdE1vN3NxcWEzYmhzTnN4S1NYTVJ0MHJtMHBHSGh4OWFWcnZ3eUltak5mLXpMWTB6UUhWRVNUek1NRzlpd052dXlVY2JZOTU2NlVrcFVoUlE2VDU0Skh2ZGJRWVpzWGhsOVBDTnZrQjZKcUc3NGN6d2M4UkU4ZFBDSXBPRnB3clpWVVNndjJUWWNaSGE5Z0g3aVljcjUtSW1OOVg1Rk1VZFk?oc=5",
+    "snippet": "Alberta municipalities split on future of integrated EMS services CBC",
+    "publishedAt": "2026-05-13T07:00:00.000Z",
+    "region": "Lethbridge",
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
+  },
+  {
+    "id": "GrandePrairie:https://news.google.com/rss/articles/CBMimwFBVV95cUxOcVlDVjZFemx0LUczeGRJUEJwRVd4Ni11S2V1QjhXaVN6eHhOaW90QV9iT2g1MXpVTDdBdllBQW5MMFpTeV9leHpYelEweHZncDFkX0lJcHltMll5T1B3RUJsRW1YMTh3UHRLT",
+    "title": "More issues with surgical instrument sterilization at GPRH - EverythingGP",
+    "source": "EverythingGP",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcVlDVjZFemx0LUczeGRJUEJwRVd4Ni11S2V1QjhXaVN6eHhOaW90QV9iT2g1MXpVTDdBdllBQW5MMFpTeV9leHpYelEweHZncDFkX0lJcHltMll5T1B3RUJsRW1YMTh3UHRLTTBxT2pwMm5PZVIxWlczbVA2amp0MWFSSkhfZkxycUxzdlNOdURIVGZuSUJVeUx4TQ?oc=5",
+    "snippet": "More issues with surgical instrument sterilization at GPRH EverythingGP",
+    "publishedAt": "2026-05-07T07:00:00.000Z",
+    "region": "GrandePrairie",
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
     "id": "Lethbridge:https://news.google.com/rss/articles/CBMilwFBVV95cUxOcGt0X0R5M3pFbjNiLUNmVVlfN09ZZjdOYTZZSFNDYV9NWTFHNVdwckJBQ1hublZXYkRMbWRkbXVJbjF3N1dxRU5oNzdzUFVYNTlEWkxwNmxsallTLTFfSXBuT05kSmRHck5sVmlG",
@@ -217,7 +237,7 @@
     "snippet": "Lethbridge could lose 114-year-old integrated fire, emergency service Global News",
     "publishedAt": "2026-05-01T07:00:00.000Z",
     "region": "Lethbridge",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
     "id": "GrandePrairie:https://news.google.com/rss/articles/CBMipAFBVV95cUxOb1ZEdGpLSVRsZy1xbXEtc2VmZnYxaHYxc3duQ214MEUxVlFCRm95cHRaOUZlMDI0TGliTnR5UXpGZ2h4S09WY3Z6NVBOMVVaUHVXMEh2SlhQdzNxTHlhQ0x0ellCR0ZBa2k5Q",
@@ -227,7 +247,7 @@
     "snippet": "Woman airlifted for gallbladder surgery after tool sterilization issues at northern Alberta hospital CBC",
     "publishedAt": "2026-04-29T07:00:00.000Z",
     "region": "GrandePrairie",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
     "id": "GrandePrairie:https://news.google.com/rss/articles/CBMinAFBVV95cUxNNkhaVFVWLWx4RzNXaGlCdURjRDh0RUM1d1BWdlg4Ui1jX1B1bXZGTlpXd3paWTdfSGp6M0NEa29RVnZKMjB0ZWZsT3ZYWkJpTEI4ZWJ0bS1KbWpzRDBPaUlCZlFBRVQ2a2lDM",
@@ -237,7 +257,7 @@
     "snippet": "Elective surgeries postponed at Grande Prairie hospital due to surgical tool sterilization issues CBC",
     "publishedAt": "2026-04-28T07:00:00.000Z",
     "region": "GrandePrairie",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
     "id": "GrandePrairie:https://news.google.com/rss/articles/CBMitAFBVV95cUxOQldwcUUxaHpiNnVGa1dfR043VzItSHdjVHJtNmlmU2wyTlNoTTdRcXNNZnhnWXY2bU1lVzFlZGVDeTRxYV84a3RCNFpkNFhlSDl1SGNpbDEzelI5bjFkeTd3eGJSX1pFUkFpV",
@@ -247,7 +267,7 @@
     "snippet": "Measles Exposure Confirmed at Grande Prairie Hospital Emergency Department Culture Alberta",
     "publishedAt": "2026-04-28T07:00:00.000Z",
     "region": "GrandePrairie",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
     "id": "Edmonton:https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLW9NdWNVa1hXc2FXSzhzOXNsY3hqQlBSZ1pWTUZOMVhJT0FoTWpsRkJBdXB6cEk0NHF5ZW5SRXQ0eGZ6cEs4V2FvRnE0RjkxUzMyQjhxbWEyLXJIWVh5X0l2Vzk0MzFDWWJVLUN3MH",
@@ -257,7 +277,7 @@
     "snippet": "Albertans need immediate action against violence in hospital emergency departments United Nurses of Alberta",
     "publishedAt": "2026-04-07T07:00:00.000Z",
     "region": "Edmonton",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
     "id": "Lethbridge:https://news.google.com/rss/articles/CBMimwFBVV95cUxObnhBMUdzaGNLM3lmLUcyb1d6Yk9tNS1jZlpRbjZwWUtUQ0FLckJ0amhYcloyNXl0MGlQVnRPYi03bXVEeE04ZW1vZnp0clBGUkhyQ0dqU3pJSlRJMW8wejVKZ0JQRHk5ZFVyVGFF",
@@ -267,7 +287,7 @@
     "snippet": "City asking for provincial EMS contract talks to continue City of Lethbridge",
     "publishedAt": "2026-03-25T07:00:00.000Z",
     "region": "Lethbridge",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
     "id": "Edmonton:https://news.google.com/rss/articles/CBMilwFBVV95cUxNTFhFVmJyYk9GeGQ3UVpVY3pnWE40UE8wSXRDbnhJVnBSY2JiZUo0LWRGVUtuZnVsU2dqVlFlTXY4RFNhTEc5QUp3c0t0V0gwODlsdWh4c0JJZmRtM0J6alIwWW00T1pOYVRUVnB6aD",
@@ -277,7 +297,17 @@
     "snippet": "Alberta hospitals must admit patients to prevent ER backlogs, says review into Edmonton man's death CBC",
     "publishedAt": "2026-03-12T07:00:00.000Z",
     "region": "Edmonton",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
+  },
+  {
+    "id": "RedDeer:https://news.google.com/rss/articles/CBMioAFBVV95cUxNdnRYdGo3cHBZOXdWVnVlSzhESEJYdnhFckJrbVJXbnZmUmhhWjRxUEkzUndjbWxvblhBeGdXYlNyNk43MVp4RzE1VFByckd2WDJCUFM0X2xOZExJMGdYNjVWZG1HaDV6b0Q0eXp1NnE",
+    "title": "Temporary closure of Ponoka Emergency Dept Monday evening - CentralAlbertaOnline.com",
+    "source": "CentralAlbertaOnline.com",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdnRYdGo3cHBZOXdWVnVlSzhESEJYdnhFckJrbVJXbnZmUmhhWjRxUEkzUndjbWxvblhBeGdXYlNyNk43MVp4RzE1VFByckd2WDJCUFM0X2xOZExJMGdYNjVWZG1HaDV6b0Q0eXp1NnE4X0pUT3ZiT0NmZWVUa1FXa2h5Y3g0Z0ZzeXpjS2VubXpZelYtTDl1c0pvSVZNVjVo?oc=5",
+    "snippet": "Temporary closure of Ponoka Emergency Dept Monday evening CentralAlbertaOnline.com",
+    "publishedAt": "2026-03-02T08:00:00.000Z",
+    "region": "RedDeer",
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
     "id": "Calgary:https://news.google.com/rss/articles/CBMihgFBVV95cUxQeENvZHowb0p3NUl6ZlU2REYtdmx2S3dzUUFFbGVwMWh2NjVLNk1mTWdfbU12OGVEd2hSUkt5ZHpPTVpERHpjNnFkSFBWNlRxVXRLUzNUTTJReGFjZVpCZXk4N0hyNnZsRl8yNWxvWHl",
@@ -287,27 +317,7 @@
     "snippet": "Hospital overcrowding key factor in long emergency room waits, Alberta study shows CBC",
     "publishedAt": "2026-02-03T08:00:00.000Z",
     "region": "Calgary",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
-  },
-  {
-    "id": "MedicineHat:https://news.google.com/rss/articles/CBMimgFBVV95cUxNOU1wUzJlZk1Fc1J0bUFLdy1jczlTYjhhVUdRRUw3eENyMVBpNFluUlhDdXd1aUFadEpMNnViUWdJa0x1Rlhad1lacFp0YTJUSGw5eTBYa3FJaDI1dmtrSGZQcXEtX1daRVgyTnl",
-    "title": "Patients detail ‘disaster’ inside Alberta emergency departments - CityNews Calgary",
-    "source": "CityNews Calgary",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOU1wUzJlZk1Fc1J0bUFLdy1jczlTYjhhVUdRRUw3eENyMVBpNFluUlhDdXd1aUFadEpMNnViUWdJa0x1Rlhad1lacFp0YTJUSGw5eTBYa3FJaDI1dmtrSGZQcXEtX1daRVgyTnlPRV9VcWdZaDAwVDhmTFk0Qko4Zy03c0piZnRaX2gzWDhwcGN1clhJRjJiZ2tn?oc=5",
-    "snippet": "Patients detail ‘disaster’ inside Alberta emergency departments CityNews Calgary",
-    "publishedAt": "2026-01-28T08:00:00.000Z",
-    "region": "MedicineHat",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
-  },
-  {
-    "id": "Calgary:https://news.google.com/rss/articles/CBMiigFBVV95cUxQeFl3NE1oRUlvVHZOT2dZZ0NMeEF1Q2g2STVMTWc2dXVuRzlvZnh6akI2aDh3NmxTZ3lnR2dPUE4xNFJjY0F3bnRnWlpOYTgyUkptcWdiYUJIX19USXl2bjAyWGRIUDBCbnNFaEpnaEN",
-    "title": "'Please don't let me die': Calgary patients recount long waits in emergency rooms - CBC",
-    "source": "CBC",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeFl3NE1oRUlvVHZOT2dZZ0NMeEF1Q2g2STVMTWc2dXVuRzlvZnh6akI2aDh3NmxTZ3lnR2dPUE4xNFJjY0F3bnRnWlpOYTgyUkptcWdiYUJIX19USXl2bjAyWGRIUDBCbnNFaEpnaENGbDhJMHQ3VDBKYXotdDd2cHdxMFFRMm5vdnc?oc=5",
-    "snippet": "'Please don't let me die': Calgary patients recount long waits in emergency rooms CBC",
-    "publishedAt": "2026-01-27T08:00:00.000Z",
-    "region": "Calgary",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
     "id": "RedDeer:https://news.google.com/rss/articles/CBMif0FVX3lxTFA2Rk41blI3ZW8tZE5hcEFhVFlnYml1QkRtN0NOakdZZC0zd0JDb0hHLWVBb1ZoSGdUNFh3NFhzYUFqa1NVLVFfT0xSS2dMMERKcW8zQ1hRMko5ZjhNcmZCQ3dwd0NlMGYxVFJpajdLYXh",
@@ -317,7 +327,7 @@
     "snippet": "CUPE Alberta launches campaign for health care state of emergency CUPE",
     "publishedAt": "2026-01-21T08:00:00.000Z",
     "region": "RedDeer",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
     "id": "MedicineHat:https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUVFaTW9KeDAwbl83YW9UREJxNGt4cFFXS0VjSFJMVV9BVU1HZ2dVbEZQaTUzZFdDU1d5dmRPcEZIUm1ZNXdic0R1NE1zTEY4MlJBNVFGTm82cjV1bFNRSlFuRlE0eE1DaGhNajB",
@@ -327,7 +337,7 @@
     "snippet": "Alberta’s emergency room doctors present front-line horror stories of preventable deaths Lethbridge News Now",
     "publishedAt": "2026-01-20T08:00:00.000Z",
     "region": "MedicineHat",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
     "id": "MedicineHat:https://news.google.com/rss/articles/CBMilgFBVV95cUxPZE5PS0Z6R1JlYWVyeU1ZTW50aUVVWVJPVVlsaXZrUEFYQ1NDdlp6T2JiZkx5LTRLWHl6Vnc1Zk5HeHpwbFRWdTZFVVNEaTVobEVLOXFLUFRtckJNNW5tYnk4WlRibzY3MmU5UHo",
@@ -337,27 +347,27 @@
     "snippet": "Alberta emergency doctors compile list of what they say are 6 potentially preventable ER deaths CBC",
     "publishedAt": "2026-01-19T08:00:00.000Z",
     "region": "MedicineHat",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
-    "id": "FortMcMurray:https://news.google.com/rss/articles/CBMie0FVX3lxTFA3VmgwZkk1UGNVeTBQN2I0QklfTzhxZXpzbEZpS2FIMnpOZXlYTmRyOEFlQnplTm1xZUtMeUVjMHBoOHJnRUJxNmhmbDRLYmxDVi14MlVEM0VoVHhHMmdLQ3oxQ2hTMm5OeWszUm",
-    "title": "Alberta orders fatality inquiry into death of man at Edmonton emergency room - CBC",
-    "source": "CBC",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3VmgwZkk1UGNVeTBQN2I0QklfTzhxZXpzbEZpS2FIMnpOZXlYTmRyOEFlQnplTm1xZUtMeUVjMHBoOHJnRUJxNmhmbDRLYmxDVi14MlVEM0VoVHhHMmdLQ3oxQ2hTMm5OeWszUmNoazJBOFMyZ1NKdDJBOA?oc=5",
-    "snippet": "Alberta orders fatality inquiry into death of man at Edmonton emergency room CBC",
-    "publishedAt": "2026-01-15T08:00:00.000Z",
-    "region": "FortMcMurray",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "id": "RedDeer:https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSUJhMEQ5VWt0YW85eEtTVFdoaVpHZUFDYXZxMnlBNklnVXZQVXlXYldQREpDU29hczI4SWoxbGFOTnhSelBua1JiSHA3UlJ6Z180eGd6RFpFLXM5NDFzV0VtQkM5RFNFUGRZZndqSUI",
+    "title": "‘We need to declare a state of emergency’: Doctors sound alarm over hospital wait times - CTV News",
+    "source": "CTV News",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSUJhMEQ5VWt0YW85eEtTVFdoaVpHZUFDYXZxMnlBNklnVXZQVXlXYldQREpDU29hczI4SWoxbGFOTnhSelBua1JiSHA3UlJ6Z180eGd6RFpFLXM5NDFzV0VtQkM5RFNFUGRZZndqSUI3RE9tNFpCQ1VyOTRCd1hEZFlGMWs4SjMzcTh1SnRLaFU2dE11enpobXBhajIwNF9mckJjTFdaZExfdWRwb3pmbjlrbjBWV1lxdkh6bUpoMk1sdw?oc=5",
+    "snippet": "‘We need to declare a state of emergency’: Doctors sound alarm over hospital wait times CTV News",
+    "publishedAt": "2026-01-08T08:00:00.000Z",
+    "region": "RedDeer",
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
-    "id": "FortMcMurray:https://news.google.com/rss/articles/CBMiggFBVV95cUxPT091S1ZjN3U4dmtLOXRLVUhpVVNLWXp0b3VGcnB4ZjJ1WG5aa3NibnJBTmRVQWtPS3MtelBLdGtOdVJVSlZrVUxNcHdHNVJRNmJjQkVCcHg4dVRiSkhCdXJfcUlOUGtpdUlCaj",
-    "title": "'I want justice': Wife demands answers and accountability after 44-year-old Edmonton man dies waiting in ER - Edmonton Journal",
-    "source": "Edmonton Journal",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT091S1ZjN3U4dmtLOXRLVUhpVVNLWXp0b3VGcnB4ZjJ1WG5aa3NibnJBTmRVQWtPS3MtelBLdGtOdVJVSlZrVUxNcHdHNVJRNmJjQkVCcHg4dVRiSkhCdXJfcUlOUGtpdUlCajhwaDhYajB3VkJiSTVUMVBPNVo0S05n?oc=5",
-    "snippet": "'I want justice': Wife demands answers and accountability after 44-year-old Edmonton man dies waiting in ER Edmonton Journal",
-    "publishedAt": "2025-12-26T08:00:00.000Z",
-    "region": "FortMcMurray",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "id": "MedicineHat:https://news.google.com/rss/articles/CBMixgFBVV95cUxNckxiX0EtWUk2MjBYLTlYS19zbEVqMHBoMUc5ZGsyRjMteWlGZ1o3Q0VtamtYT1NWOENzVl9pcHJpVHR5WUVidEtKSlM2T1N4YnBPQWVuakdvRnBFVHA2dkFjbk5DTzdXQmNTLWt",
+    "title": "Edmonton ER death strikes fear in Medicine Hat man waiting for neurosurgical evaluation - CTV News",
+    "source": "CTV News",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNckxiX0EtWUk2MjBYLTlYS19zbEVqMHBoMUc5ZGsyRjMteWlGZ1o3Q0VtamtYT1NWOENzVl9pcHJpVHR5WUVidEtKSlM2T1N4YnBPQWVuakdvRnBFVHA2dkFjbk5DTzdXQmNTLWtaZ0RZWUR0NHROODJnM0t1eVdTTUc3VWtLVXFSbDNLMFh1MnRsUmJValFpVnBEUnViUGM5dXJzcXp3S3VJUHJlWE54cDhLZmNHRVQyeWNSbDB4b0thRW1RSnc?oc=5",
+    "snippet": "Edmonton ER death strikes fear in Medicine Hat man waiting for neurosurgical evaluation CTV News",
+    "publishedAt": "2025-12-30T08:00:00.000Z",
+    "region": "MedicineHat",
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
     "id": "MedicineHat:https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTUZzVHh0Y1ZrYTFIN2Z1RjRJYXpfNy1XSVo1MmQwUUVUVFRUMU5aWi0ta2VtWFYxWTVxeTBNMnNWRWltclRPZFFZSERkSmZKUXBxUU9NbmNVeEMyLVNPdnh2VWhCcGlCM05jZGt",
@@ -367,7 +377,7 @@
     "snippet": "South Zone emergency rooms have lower wait times, but Medicine Hat Regional Hospital among highest CHAT News Today",
     "publishedAt": "2025-06-04T07:00:00.000Z",
     "region": "MedicineHat",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
     "id": "MedicineHat:https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaTJnZ0xkeVExN0VJZlFPZHp5ZkZMa3hFU1ljOV9JQ0RDOGd4NGhOSEpkWmdtZjgxeDN2cWIyS0dPSXVMUWN5LXFzUTJMRDhHLWlLcDlYM1hZbDh6WWw5SlVUM0F1VlBIMHJaejh",
@@ -377,16 +387,16 @@
     "snippet": "Small southern Alberta health centres have lower ER wait times, study suggests CTV News",
     "publishedAt": "2025-06-03T07:00:00.000Z",
     "region": "MedicineHat",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   },
   {
-    "id": "FortMcMurray:https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3RWhNeHAwejltMkxxMk5aUGxMTFVuVkdmdVg3Ry1pMjQxa0tpcXdFX09EemJhdWt0Zm9RSEpjRU1zb1hiNTZNVkx0aHZ1Zms?oc=5",
-    "title": "Fort McMurray evacuates patients in “surreal” flight - CMAJ.ca",
-    "source": "CMAJ.ca",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3RWhNeHAwejltMkxxMk5aUGxMTFVuVkdmdVg3Ry1pMjQxa0tpcXdFX09EemJhdWt0Zm9RSEpjRU1zb1hiNTZNVkx0aHZ1Zms?oc=5",
-    "snippet": "Fort McMurray evacuates patients in “surreal” flight CMAJ.ca",
-    "publishedAt": "2022-07-07T05:24:55.000Z",
-    "region": "FortMcMurray",
-    "fetchedAt": "2026-12-03T13:07:37.480Z"
+    "id": "MedicineHat:https://news.google.com/rss/articles/CBMipAFBVV95cUxOcXNTWnpSTmhGX2c2YkptT2hXSDBCNENYazlscDNORFQxcVZFR2VXdGNyZVhxandBUWJYSGRwU2g2UDRxVlB4YXB0T1lVWmw5UWlDTGp5RHBYanBVbkdnUm5qckptcm5rTUtlbnh",
+    "title": "Hat to get one of eight urgent care facilities - Medicine Hat News",
+    "source": "Medicine Hat News",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcXNTWnpSTmhGX2c2YkptT2hXSDBCNENYazlscDNORFQxcVZFR2VXdGNyZVhxandBUWJYSGRwU2g2UDRxVlB4YXB0T1lVWmw5UWlDTGp5RHBYanBVbkdnUm5qckptcm5rTUtlbnh4eG1SV2dMUnJhOTFVanNLRzVxS3l3Z3BSZ1dzcjVXNkVQUFo5M29qa0lKdE1rU1pxLVdwYWliRw?oc=5",
+    "snippet": "Hat to get one of eight urgent care facilities Medicine Hat News",
+    "publishedAt": "2025-03-29T07:00:00.000Z",
+    "region": "MedicineHat",
+    "fetchedAt": "2026-12-04T19:37:14.520Z"
   }
 ]
